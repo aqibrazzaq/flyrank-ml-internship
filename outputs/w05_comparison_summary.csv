@@ -1,0 +1,7 @@
+metric,value
+comparison_population,27801.0
+baseline_top20,20.0
+opportunity_top20,20.0
+common_top20_records,2.0
+baseline_refresh_candidates,5.0
+spearman_correlation,0.0224
